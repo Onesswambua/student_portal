@@ -1,0 +1,8 @@
+# Basic hardening (Apache)
+Options -Indexes
+<FilesMatch "^(config|header|footer)\.php$">
+    Require all denied
+</FilesMatch>
+<FilesMatch "\.sql$">
+    Require all denied
+</FilesMatch>
